@@ -26,3 +26,7 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Formación del equipo y planificación de sprint.
 - Objetivos visuales de progreso y especialización.
 - Tema claro/oscuro independiente, con preferencia local.
+
+## Versión 4
+
+Previsión de recursos y plazo, acción de documentación e informe del estudio ficticio.
