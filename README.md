@@ -30,3 +30,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Previsión de recursos y plazo, acción de documentación e informe del estudio ficticio.
+
+## Versión 5
+
+Retrospectiva visual con indicadores y sugerencias de gestión dentro de la partida.
+
+Biblioteca de hasta 12 espacios locales: Partidas del estudio ficticio. Carga y deshacer carga.
