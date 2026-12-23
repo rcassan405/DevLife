@@ -19,3 +19,10 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Dificultad variable y recompensas distintas según el proyecto.
 - Automatización de pruebas y refactorización como decisiones adicionales.
 - Gráfica de fondos e importación de partidas.
+
+## Novedades v3
+
+- Plazos diferenciados, con penalización ficticia por retraso.
+- Formación del equipo y planificación de sprint.
+- Objetivos visuales de progreso y especialización.
+- Tema claro/oscuro independiente, con preferencia local.
