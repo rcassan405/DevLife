@@ -13,3 +13,9 @@ Sube los archivos a un repositorio propio. En Settings → Pages, selecciona Dep
 
 ## Tecnología
 HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corresponde. No requiere claves ni servicios externos.
+
+## Novedades v2
+
+- Dificultad variable y recompensas distintas según el proyecto.
+- Automatización de pruebas y refactorización como decisiones adicionales.
+- Gráfica de fondos e importación de partidas.
